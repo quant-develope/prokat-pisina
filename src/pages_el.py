@@ -3,14 +3,15 @@ Part 2 (pool types: service landing pages) is pages_el2.py, part 3 (materials, p
 
 AREA = "Αττική, νησιά και όλη η Ελλάδα"
 
-NAV = [("rect", "Πισίνες"), ("liner", "Μεμβράνη"), ("process", "Διαδικασία"), ("projects", "Έργα"),
+NAV = [("mini", "Μίνι πισίνα"), ("plunge", "Plunge pool"), ("dims", "Διαστάσεις"), ("liner", "Μεμβράνη"), ("projects", "Έργα"),
        ("faq", "Απορίες"), ("contact", "Επικοινωνία")]
 
 MENU = [
-    ("Τύποι πισίνας", [("rect", "Ορθογώνια οικογενειακή"), ("infinity", "Infinity / υπερχείλιση"), ("mini", "Μίνι πισίνα"),
-                       ("plunge", "Plunge pool"), ("slope", "Σε επικλινές οικόπεδο"), ("roof", "Σε ταράτσα"),
-                       ("hotel", "Για ξενοδοχεία & Airbnb"), ("kids", "Με ρηχή ζώνη για παιδιά"), ("swim", "Με αντίθετη κολύμβηση"),
-                       ("spa", "Spa & υδρομασάζ"), ("renovation", "Ανακαίνιση παλιάς πισίνας"), ("islands", "Πισίνες στα νησιά")]),
+    ("Μικρές πισίνες", [("mini", "Μίνι πισίνα"), ("plunge", "Plunge pool"), ("cocktail", "Cocktail pool"),
+                        ("spa", "Spa & υδρομασάζ"), ("roof", "Σε ταράτσα"), ("dims", "Διαστάσεις μικρής πισίνας"),
+                        ("smallcare", "Συντήρηση μικρής πισίνας")]),
+    ("Άλλες πισίνες", [("rect", "Ορθογώνια οικογενειακή"), ("slope", "Σε επικλινές οικόπεδο"),
+                       ("kids", "Με ρηχή ζώνη για παιδιά"), ("swim", "Με αντίθετη κολύμβηση")]),
     ("Υλικά & τεχνικά", [("steel", "Γαλβανισμένος χάλυβας"), ("liner", "Μεμβράνη Haogenplast"), ("filtration", "Φιλτράρισμα"),
                          ("pump", "Αντλία inverter"), ("heatpump", "Αντλία θερμότητας"), ("lighting", "Φωτισμός RGB"),
                          ("automation", "Αυτοματισμοί & Wi-Fi"), ("cover", "Καλύμματα")]),
@@ -26,8 +27,8 @@ FORM = dict(eb="Δωρεάν μελέτη", h="Πείτε μας πού θέλε
             p="Αφήστε όνομα και τηλέφωνο. Σας καλεί ο ίδιος τεχνικός που θα έρθει στον χώρο, όχι τηλεφωνικό κέντρο.",
             perks=["Μας γράφετε ή μας τηλεφωνείτε", "Ερχόμαστε, μετράμε, φωτογραφίζουμε", "Παίρνετε γραπτή κοστολόγηση ανά εργασία"],
             name="Ονοματεπώνυμο", phone="Κινητό ή σταθερό", area="Περιοχή / νησί", type="Τι σας ενδιαφέρει",
-            opts=["Καινούργια πισίνα", "Infinity / υπερχείλιση", "Μίνι ή plunge pool", "Spa με υδρομασάζ", "Ανακαίνιση παλιάς πισίνας", "Θέλω πρώτα συμβουλή"],
-            msg="Λίγα λόγια για τον χώρο", ph="π.χ. κήπος 10 × 6 μ., ελαφριά κλίση, πρόσβαση από δρόμο",
+            opts=["Μίνι πισίνα", "Plunge ή cocktail pool", "Spa με υδρομασάζ", "Πισίνα σε ταράτσα", "Μεγαλύτερη πισίνα", "Θέλω πρώτα συμβουλή"],
+            msg="Λίγα λόγια για τον χώρο", ph="π.χ. αυλή 6 × 5 μ., είσοδος από στενό διάδρομο",
             send="Στείλτε το αίτημα", alt="Ή στείλτε το ίδιο μήνυμα με",
             note="Τα στοιχεία σας τα βλέπει μόνο ο τεχνικός μας.", privt="Προσωπικά δεδομένα")
 
@@ -35,12 +36,12 @@ FORM = dict(eb="Δωρεάν μελέτη", h="Πείτε μας πού θέλε
 def _home(p, B):
     L = lambda k: B.path_of("el", k)  # noqa: E731
     pc = lambda n, s="(min-width: 1000px) 30vw, 100vw": B.pic(n, "el", s, zoom=False)  # noqa: E731
-    tiles = [("rect", "pisina-me-gkazon-kai-xylo", "Ορθογώνια οικογενειακή", "Η κλασική πισίνα κήπου, με σκαλοπάτια σε όλο το πλάτος."),
-             ("infinity", "infinity-pisina-skouri-membrani", "Infinity / υπερχείλιση", "Το νερό στο ύψος του δαπέδου, για οικόπεδα με θέα."),
-             ("mini", "mikri-pisina-aulis-thea-kolpos", "Μίνι πισίνα", "Για αυλές και πίσω κήπους από λίγα τετραγωνικά."),
-             ("slope", "ypsomeni-pisina-pagkos-maxilaria", "Σε επικλινές οικόπεδο", "Μισή μέσα στο έδαφος, μισή έξω, με πάγκο για κάθισμα."),
+    tiles = [("mini", "mikri-pisina-aulis-thea-kolpos", "Μίνι πισίνα", "Για αυλές και πίσω κήπους από λίγα τετραγωνικά."),
+             ("plunge", "skouro-nero-pisinas-deck", "Plunge pool", "Μικρή στο πάτημα, βαθιά όσο χρειάζεται για δροσιά."),
+             ("cocktail", "ypsomeni-pisina-pagkos-maxilaria", "Cocktail pool", "Ρηχή, με πάγκους: καθιστικό μέσα στο νερό."),
              ("spa", "spa-pisina-kalamoti-pergola-limnos", "Spa & υδρομασάζ", "Ζεστό νερό και στόμια μασάζ, όλο τον χρόνο."),
-             ("renovation", "membrani-gkri-meta-tin-kollisi", "Ανακαίνιση", "Παλιά πισίνα από μπετόν; Τη ντύνουμε με νέα μεμβράνη.")]
+             ("roof", "pisina-prokat-taratsa-thalassa-sourouro", "Σε ταράτσα", "Μικρή πισίνα πάνω από την πόλη, με στατική μελέτη."),
+             ("dims", "skalopatia-oloklira-plati", "Διαστάσεις", "Από 3 × 2 ως 6 × 3 μ.: τι χωράει στην αυλή σας.")]
     cards = "".join('<a class="tile" href="%s">%s<span class="tile-t"><b>%s</b><small>%s</small><i>Περισσότερα →</i></span></a>' % (L(k), pc(n), t, s) for k, n, t, s in tiles)
     places = "".join("<span>%s</span>" % x for x in ["Λήμνος", "Μύκονος", "Ρόδος", "Κέρκυρα", "Σαλαμίνα", "Ωρωπός", "Τρίκαλα", "Καλλιθέα", "Βόρεια προάστια"] * 2)
     sw = B.gallery(["haogenplast-white-deigma", "haogenplast-sand-deigma", "haogenplast-navy-blue-deigma", "haogenplast-black-deigma"], "el", "gal sw")
@@ -48,10 +49,10 @@ def _home(p, B):
  <div class="hero-bg">{hero}</div>
  <div class="w hero-in">
   <div>
-   <p class="kick">Pisina Prokat - Spartakos · {area}</p>
-   <h1>Μόνιμη πισίνα προκάτ, <em>με το νερό μέσα σε λίγες εβδομάδες</em></h1>
+   <p class="kick">Μικρές πισίνες προκάτ · {area}</p>
+   <h1>Μικρή πισίνα για αυλή και κήπο, <em>μόνιμη, με το νερό σε λίγες εβδομάδες</em></h1>
    <p class="lead">Χαλύβδινα γαλβανισμένα τοιχώματα από το εργοστάσιο, μεμβράνη Haogenplast με εγγύηση δέκα χρόνων και ένα συνεργείο που κάνει όλη τη δουλειά, από τη μέτρηση ως το πρώτο βουτηχτό.</p>
-   <ul class="ticks"><li>Επίσκεψη και γραπτή κοστολόγηση χωρίς χρέωση</li><li>Πισίνες έως 50 m² με έγκριση εργασιών μικρής κλίμακας</li><li>Έργα σε Αττική, Κυκλάδες, Δωδεκάνησα, Ιόνιο, Βόρειο Αιγαίο</li></ul>
+   <ul class="ticks"><li>Μίνι, plunge και cocktail pool από περίπου 3 × 2 μ.</li><li>Τοιχώματα που περνούν από στενή είσοδο, χωρίς μεγάλα μηχανήματα</li><li>Επίσκεψη και γραπτή κοστολόγηση χωρίς χρέωση</li></ul>
    <p class="hero-note">Προτιμάτε να μιλήσετε; <a href="tel:+302121048320">212 104 8320</a> ή WhatsApp <a href="https://wa.me/{wa}">693 650 5824</a></p>
   </div>
   {card}
@@ -60,7 +61,7 @@ def _home(p, B):
 </section>
 {trust}
 <div class="places" aria-label="Περιοχές όπου έχουμε κατασκευάσει πισίνες"><div class="places-t">{places}</div></div>
-<section class="band"><div class="w"><div class="bh"><div><p class="kick">Τι κατασκευάζουμε</p><h2>Μία τεχνολογία, πολλά σχήματα πισίνας</h2></div><a class="more" href="{hotel}">Πισίνες για ξενοδοχεία →</a></div>
+<section class="band"><div class="w"><div class="bh"><div><p class="kick">Τι κατασκευάζουμε</p><h2>Μικρές πισίνες για αυλές, κήπους και ταράτσες</h2></div><a class="more" href="{rect}">Και μεγαλύτερη πισίνα κήπου →</a></div>
 <div class="tiles">{cards}</div></div></section>
 <section class="band band-mint"><div class="w two">
  <div><p class="kick">Γιατί προκάτ</p><h2>Πισίνα που στήνεται σαν κατασκευή ακριβείας, όχι σαν οικοδομή</h2>
@@ -95,13 +96,13 @@ def _home(p, B):
            m3=B.fig("lefki-membrani-tirkouaz-ilios", "el", "(min-width: 1000px) 15vw, 50vw", "gfig"),
            liner_fig=B.fig("membrani-mosaiko-gemisma", "el"),
            gal=B.gallery(["pisina-prokat-taratsa-thalassa-sourouro", "skouro-nero-pisinas-deck"], "el", "gal gal-2"),
-           hotel=L("hotel"), compare=L("compare"), process=L("process"), liner=L("liner"), erga=L("projects"),
+           rect=L("rect"), compare=L("compare"), process=L("process"), liner=L("liner"), erga=L("projects"),
            permit=L("permit"), budget=L("budget"), location=L("location"), size=L("size"), heatpump=L("heatpump"), chemistry=L("chemistry"))
 
 
-HOME = dict(path="/", title="Πισίνες προκάτ με γραπτή προσφορά | Pisina Prokat - Spartakos",
-            desc="Μόνιμες πισίνες προκάτ από γαλβανισμένο χάλυβα με μεμβράνη Haogenplast. Infinity, μίνι, spa, ανακαίνιση. Δωρεάν επίσκεψη και γραπτή προσφορά.",
-            h1="Πισίνες προκάτ", short="Αρχική", hero="infinity-pisina-thea-chorio", body=_home, cls="home", form_id="prosfora-2",
+HOME = dict(path="/", title="Μικρή πισίνα & μίνι πισίνα προκάτ | Pisina Prokat - Spartakos",
+            desc="Μικρή πισίνα προκάτ για αυλή, κήπο και ταράτσα: μίνι πισίνα, plunge pool, cocktail pool και spa από περίπου 3 × 2 μ. Δωρεάν επίσκεψη και γραπτή προσφορά.",
+            h1="Μικρή πισίνα προκάτ", short="Αρχική", hero="infinity-pisina-thea-chorio", body=_home, cls="home", form_id="prosfora-2",
             form_title="Ας δούμε μαζί τον χώρο σας",
             faq=[("Σε πόσο καιρό θα έχω πισίνα;", "Η δουλειά στο οικόπεδο κρατάει λίγες εβδομάδες, επειδή τα τοιχώματα έρχονται έτοιμα και δεν περιμένουμε να ωριμάσει σκυρόδεμα σε όλη την πισίνα. Πριν από αυτό μετράει ο χρόνος για τα χαρτιά. Το πρόγραμμα το γράφουμε στην προσφορά."),
                  ("Γιατί δεν βλέπω τιμές;", "Γιατί δύο πισίνες ίδιων διαστάσεων μπορεί να έχουν εντελώς άλλο κόστος, ανάλογα με το έδαφος, την πρόσβαση και τον εξοπλισμό. Προτιμάμε να σας δώσουμε έναν αριθμό που ισχύει, γραπτά, μετά την επίσκεψη."),
@@ -138,7 +139,7 @@ PAGES["projects"] = dict(
     slug="fotografies-ergon", short="Έργα", title="Φωτογραφίες έργων: πισίνες προκάτ | Pisina Prokat - Spartakos",
     desc="Φωτογραφίες από πισίνες προκάτ που κατασκευάσαμε: Λήμνος, infinity, spa, πισίνες πάνω από το έδαφος, νυχτερινός φωτισμός και στάδια κατασκευής.",
     h1="Έργα", hero="mosaiko-kai-deck-to-vrady", body=_projects,
-    rel=["infinity", "spa", "slope", "islands"])
+    rel=["rect", "spa", "slope", "location"])
 
 
 def _faq(p, B):
@@ -159,9 +160,9 @@ PAGES["faq"] = dict(
          ("Θα ανέβει πολύ ο λογαριασμός ρεύματος;", 'Ο βασικός καταναλωτής είναι η αντλία. Με αντλία inverter που δουλεύει σε χαμηλές στροφές τις περισσότερες ώρες, η κατανάλωση πέφτει πολύ. Δείτε <a href="/antlia-inverter-pisinas/">αντλία inverter</a>.'),
          ("Από πού θα έρθει το νερό του πρώτου γεμίσματος;", "Από το δίκτυο, από γεώτρηση ή με βυτίο. Ο όγκος βγαίνει από μήκος × πλάτος × μέσο βάθος: μια πισίνα 7 × 3,5 μ. με μέσο βάθος 1,35 μ. θέλει περίπου 33 κυβικά."),
          ("Αδειάζει τον χειμώνα;", 'Όχι. Μένει γεμάτη, με χαμηλωμένη στάθμη, προστατευμένες σωληνώσεις και κάλυμμα. Την άνοιξη ακολουθεί το <a href="/anoigma-pisinas-tin-anoixi/">άνοιγμα</a>.'),
-         ("Κάνετε πισίνες σε νησιά;", 'Ναι, συχνά. Δείτε <a href="/pisines-prokat-sta-nisia/">πισίνες στα νησιά</a>.'),
+         ("Ποια είναι η μικρότερη πισίνα που φτιάχνετε;", 'Γύρω στα 3 × 2 μ., σαν plunge pool. Δείτε τις <a href="/diastaseis-mikris-pisinas/">διαστάσεις μικρής πισίνας</a>.'),
          ("Πώς μαθαίνω το κόστος;", 'Με γραπτή προσφορά μετά την επίσκεψη. Δεν δίνουμε τιμές «από». Δείτε <a href="/kostos-pisinas-prokat/">από τι εξαρτάται το κόστος</a>.'),
-         ("Αναλαμβάνετε πισίνα που έφτιαξε άλλος;", 'Ναι, για ανακαίνιση με νέα μεμβράνη, αφού δούμε σε τι κατάσταση είναι τα τοιχώματα. Δείτε <a href="/anakainisi-palias-pisinas/">ανακαίνιση</a>.')],
+         ("Χωράει πισίνα σε αυλή με στενή είσοδο;", 'Συνήθως ναι. Τα τοιχώματα περνούν τμήμα τμήμα από διάδρομο περίπου ενός μέτρου. Δείτε τη <a href="/mini-pisina-prokat/">μίνι πισίνα</a>.')],
     rel=["budget", "permit", "process", "warranty"])
 
 

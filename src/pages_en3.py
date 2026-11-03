@@ -20,7 +20,7 @@ PAGES["steel"] = A(
     secs=[
         ("Why galvanising", """<p>Bare steel rusts in damp soil. Hot-dip galvanising dips it in molten zinc, which forms a layer that slowly sacrifices itself instead of the steel. On top of that, the walls never touch the pool water: the {{k:liner|membrane}} sits in between.</p>"""),
         ("Buttresses: the hidden heroes", """<p>When the pool is full, the water pushes the walls outwards. When it is empty, the soil pushes them inwards. Triangular buttresses at regular intervals, anchored in concrete, keep the walls vertical in both cases.</p>{{ph:trigones-antiridies-panels}}"""),
-        ("Factory accuracy", """<p>Because the walls are made by machine, the corners are square and the top edge is level. You can see it at the end: the membrane lies without wrinkles, the coping sits straight, and the water on an {{k:infinity|infinity}} edge spills evenly.</p>{{ph:skimmer-se-chalyvdino-toichoma}}"""),
+        ("Factory accuracy", """<p>Because the walls are made by machine, the corners are square and the top edge is level. You can see it at the end: the membrane lies without wrinkles, the coping sits straight, and the water on an infinity edge spills evenly.</p>{{ph:skimmer-se-chalyvdino-toichoma}}"""),
         ("What about earthquakes?", """<p>Steel walls have a little elasticity, and the membrane does not crack the way rendered concrete can. In a country with earthquakes this is a practical advantage: a small ground movement does not necessarily mean a leak.</p>"""),
     ],
     gal=["chalyvdina-panels-sti-seira", "panels-kai-solinoseis-ekskafi", "skalopatia-gonia-prin-membrani"],
@@ -45,7 +45,7 @@ PAGES["liner"] = A(
     gal=["haogenplast-white-deigma", "haogenplast-sand-deigma", "haogenplast-light-grey-deigma", "haogenplast-3d-sky-blue-deigma",
          "haogenplast-light-green-deigma", "haogenplast-navy-blue-deigma", "haogenplast-black-deigma", "haogenplast-pacific-deigma",
          "haogenplast-stoneflex-pearl-deigma", "haogenplast-matrix-dune-deigma", "haogenplast-larch-nature-deigma", "haogenplast-stonetile-sapphire-deigma"],
-    rel=["renovation", "infinity", "chemistry", "warranty"])
+    rel=["liner", "rect", "chemistry", "warranty"])
 
 PAGES["filtration"] = A(
     slug="pool-filtration", short="Pool filtration", kicker="Why the water stays clear",
@@ -113,7 +113,7 @@ PAGES["lighting"] = A(
         ("Light around the pool", """<p>A few low lights among the plants, an LED strip under the bench or the edge, and the pool ties into the garden. See how it looks on an {{k:slope|above-ground pool}} with hidden lighting.</p>{{ph:mosaiko-kai-deck-to-vrady}}"""),
     ],
     gal=["provoleis-led-nychta-pisina", "pisina-limnos-nychterini-fotografia", "skoteini-pisina-kipos-fota"],
-    rel=["automation", "infinity", "hotel", "renovation"])
+    rel=["automation", "rect", "roof", "liner"])
 
 PAGES["automation"] = A(
     slug="pool-automation-wifi", short="Automation & Wi-Fi", kicker="Your pool on your phone",
@@ -127,10 +127,10 @@ PAGES["automation"] = A(
         ("What you can control", """<ul class="ticks"><li>Pump hours and speed</li><li>Temperature and heat pump operation</li><li>Lights, colours and timers</li><li>pH and chlorine readings, with history</li></ul>"""),
         ("Automatic dosing", """<p>Instead of adding chlorine by eye, the unit measures and doses little and often. The water stays stable, the membrane is protected and you use fewer chemicals. The basics of water chemistry are in {{k:chemistry|pH and chlorine}}.</p>"""),
         ("Salt electrolysis", """<p>A popular alternative: you add a little salt to the water and an electrolysis cell produces chlorine inside the circuit. No buying and storing chlorine, and the water feels softer on the skin.</p>"""),
-        ("Who it is for", """<p>For owners who are often away, for {{k:hotel|rentals}} with many swimmers and for anyone who simply does not want to think about the pool. For a house lived in all year, a simple timer and a test kit are enough.</p>"""),
+        ("Who it is for", """<p>For owners who are often away, for rentals with many swimmers and for anyone who simply does not want to think about the pool. For a house lived in all year, a simple timer and a test kit are enough.</p>"""),
     ],
     gal=["pisina-limnos-nychterini-fotografia", "provoleis-led-nychta-pisina", "lefki-membrani-tirkouaz-ilios"],
-    rel=["chemistry", "pump", "heatpump", "islands"])
+    rel=["chemistry", "pump", "heatpump", "location"])
 
 PAGES["cover"] = A(
     slug="pool-covers", short="Pool covers", kicker="Clean, warm, safe water",
@@ -180,7 +180,7 @@ PAGES["permit"] = A(
 <p>We give your engineer all the technical data for the pool: dimensions, construction, equipment.</p>"""),
         ("Distances and position", """<p>The pool must keep certain distances from the plot boundaries and other buildings, according to the local rules. That is why the {{k:location|position of the pool}} is decided together with the engineer, not just by eye.</p>"""),
         ("How long to allow", """<p>Timing depends on the authority and on whether the file is complete first time. So we always say: start the paperwork early, ideally in autumn or winter. Building a prefab pool is quick, so the approval time is usually what really counts.</p>"""),
-        ("Islands and special areas", """<p>In traditional settlements, areas of archaeological interest or close to the shoreline, extra opinions may be required. For {{k:islands|pools on the islands}}, ask your engineer from the start.</p>"""),
+        ("Islands and special areas", """<p>In traditional settlements, areas of archaeological interest or close to the shoreline, extra opinions may be required. For pools on the islands, ask your engineer from the start.</p>"""),
     ],
     gal=["deck-se-kataskevi-mprosta-spiti", "mikri-pisina-aulis-thea-kolpos", "chalyvdina-panels-sti-seira"],
     rel=["location", "process", "budget", "size"])
@@ -196,7 +196,7 @@ PAGES["location"] = A(
     secs=[
         ("Sun and shade", """<p>Watch the garden for a whole day. A spot that gets sun from midday into the afternoon is ideal: it warms the water and warms you when you get out. Shade for loungers can come from a pergola, not from a tree over the water.</p>"""),
         ("Wind and trees", """<p>Wind cools the water and brings dust. A wall, a fence or a row of shrubs on the windward side makes a big difference. Deciduous trees and pines close to the pool mean more cleaning and clogged skimmers.</p>"""),
-        ("View and privacy", """<p>If the plot has a view, the pool usually faces it, and that is where an {{k:infinity|infinity edge}} shines. If neighbours look down on you, think about planting, a pergola or a different orientation.</p>{{ph:infinity-pisina-thea-chorio}}"""),
+        ("View and privacy", """<p>If the plot has a view, the pool usually faces it, and that is where an infinity edge shines. If neighbours look down on you, think about planting, a pergola or a different orientation.</p>{{ph:infinity-pisina-thea-chorio}}"""),
         ("Practical matters", """<ul class="ticks"><li>Access for the excavator and the lorry</li><li>Where the excavated soil will go</li><li>A spot for the plant room, close to the pool</li><li>Electricity and water nearby</li><li>Distances from boundaries and buildings, as set by the {{k:permit|permit}}</li></ul>"""),
     ],
     gal=["infinity-pisina-thea-chorio", "pisina-prokat-taratsa-thalassa-sourouro", "pisina-deck-xaplostres-kipos"],
@@ -277,7 +277,7 @@ PAGES["compare"] = A(
         ("Why we choose prefab", """<p>Because it gives you a pool in the dimensions you want, quickly, with no heavy machinery in the street and watertightness that does not depend on render. And because in 15 or 20 years the refresh is a new {{k:liner|membrane}}, not a rebuild. See {{k:steel|the walls}} and {{k:process|the process}}.</p>"""),
     ],
     gal=["skalopatia-gonia-prin-membrani", "chalyvdina-panels-sti-seira", "lefki-membrani-prin-to-nero"],
-    rel=["steel", "budget", "process", "renovation"])
+    rel=["steel", "budget", "process", "liner"])
 
 # ---------------- after handover ----------------
 PAGES["opening"] = A(
@@ -330,4 +330,4 @@ PAGES["warranty"] = A(
         ("The handover", """<p>At the end of the build we go through every machine together: how it starts, how it stops, what each valve does, how to backwash, what to test and how often. We leave when you feel you have it.</p>{{ph:lefki-membrani-tirkouaz-ilios}}"""),
     ],
     gal=["lefki-membrani-prin-to-nero", "membrani-gkri-meta-tin-kollisi", "akrofysio-epistrofis-nerou-pisina"],
-    rel=["liner", "opening", "renovation", "process"])
+    rel=["liner", "opening", "process"])

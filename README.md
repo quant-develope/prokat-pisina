@@ -15,3 +15,8 @@ Sales site for permanent prefab pools, Greek + English (35 + 35 pages), served b
 - Design: mint white #f4f8f7, pine #0f3d38, lemon #f2c230, aqua #2ab0c5; Commissioner + Fira Sans Condensed; round shield logo with pool ladder and wave;
   lemon pill buttons with a round arrow; photo-backed heroes; quote form card in the home hero; article + sticky side card on inner pages.
 - Owner rules: prefab (prokat) pools only, no prices, light theme.
+
+## Specialisation (owner decision 2026-11-03)
+
+This site owns **small pools**: mini pools for yards, plunge pools, cocktail pools, spas and rooftop pools, small pool sizes and care.
+Do not add infinity/villa/hotel, renovation, island or area pages: other Spartakos sites own those. Removed pages 301 in `worker.js` (MOVED).

@@ -34,28 +34,6 @@ PAGES["rect"] = S(
     gal=["anthraki-membrani-skalopatia-deck", "galazio-nero-petrinos-toichos-limnos", "skalopatia-lefki-membrani"],
     rel=["kids", "size", "liner", "cover"])
 
-PAGES["infinity"] = S(
-    slug="infinity-overflow-pool", short="Infinity pool", kicker="For plots with a view",
-    title="Prefab infinity pool: overflow edge level with the paving",
-    desc="Infinity and overflow pools with steel walls: grated channel, balance tank, dark membrane for a mirror effect. Ask for a free survey of your site.",
-    h1="Infinity pool: the water carries on where the paving ends",
-    lead="In an overflow pool the water surface sits at the same height as the paving around it. Every ripple spills into a grated channel, and the water stays still, like glass reflecting the sky.",
-    ticks=["A surface free of leaves along its whole length", "Ideal for views over sea, mountains or plains", "Pairs with a dark membrane for a mirror look"],
-    hero="infinity-pisina-thea-chorio",
-    answer="“Infinity” usually means a pool that overflows on one side, towards the view. “Full overflow” means it spills on every side. In both, the water that leaves is collected in a tank and returns through the filter.",
-    secs=[
-        ("How overflow works", """<p>The pump draws water from an underground balance tank, sends it through the filter and pushes it into the pool through floor or wall inlets. The level rises, spills gently into the channel and flows back to the tank by gravity. When people get in, the water they displace goes to the tank instead of being lost.</p>{{ph:schara-kanaliou-infinity-leptomereia}}"""),
-        ("The channel is steel too", """<p>In our pools the overflow channel is built into the same steel structure as the walls, so the levels come out accurate to the millimetre. That matters: if the edge is out of level, water will only spill at one end.</p>{{ph:metalliko-kanali-yperxeilisis-ergo}}"""),
-        ("When it is worth it, and when not", """<ul class="ticks"><li>Worth it on a plot with a view, where the pool is the centre of the garden.</li><li>Worth it when you want the pool to read as part of the architecture.</li></ul>
-<p>On very windy spots, or holiday homes that stay closed for long periods, a {{k:rect|classic skimmer pool}} is often the more sensible choice: less water in the circuit and less machinery.</p>"""),
-        ("Membrane colour for infinity", """<p>The mirror effect comes from a dark membrane: charcoal, navy or black. White gives a cheerful turquoise but reflects less. We bring samples to the visit. See the {{k:liner|Haogenplast ranges}}.</p>{{ph:infinity-pisina-skouri-membrani}}"""),
-    ],
-    faq=[("Does it lose a lot of water to evaporation?", "A little more than a skimmer pool, because the water keeps moving over the channel. A cover during the hours you are not using it cuts the losses a lot."),
-         ("Is it noisy?", "A soft trickle in the channel, which most people find pleasant. The tank and pump are in the plant room, away from where you sit."),
-         ("Does it need a big tank?", "Its volume is worked out from the pool surface and the number of swimmers you expect. We put it in the design.")],
-    gal=["infinity-pisina-skouri-membrani", "schara-kanaliou-infinity-leptomereia", "pisina-prokat-taratsa-thalassa-sourouro"],
-    rel=["location", "liner", "filtration", "lighting"])
-
 PAGES["mini"] = S(
     slug="small-courtyard-pool", short="Small pool", kicker="For courtyards and small gardens",
     title="Small prefab pool for a courtyard or compact garden",
@@ -97,7 +75,7 @@ PAGES["plunge"] = S(
          ("Can it go on a terrace?", "If there is a slab underneath, a structural check by an engineer is needed, because water is heavy. See the rooftop pool page."),
          ("Does it need a filter?", "Yes, like any permanent pool. The water circulates, is filtered and disinfected in the normal way.")],
     gal=["skoteini-pisina-kipos-fota", "mosaiko-kai-deck-to-vrady", "xylino-cheilos-pisinas-konta"],
-    rel=["mini", "spa", "roof", "hotel"])
+    rel=["mini", "spa", "roof"])
 
 PAGES["slope"] = S(
     slug="pool-on-sloping-plot", short="Pool on a slope", kicker="When the plot is not flat",
@@ -119,7 +97,7 @@ PAGES["slope"] = S(
          ("Do I save on excavation?", "Less digging usually means less spoil and fewer days with a machine. Cladding adds work though. The full picture is in the written quote."),
          ("Can it be an infinity pool?", "On sloping plots, an infinity edge facing downhill is often the most natural solution.")],
     gal=["ypsomeni-pisina-pagkos-maxilaria", "skeletos-ypsomenis-pisinas-solines", "ypsomeni-pisina-xylo-nychta"],
-    rel=["infinity", "dig", "steel", "location"])
+    rel=["rect", "dig", "steel", "location"])
 
 PAGES["roof"] = S(
     slug="rooftop-pool", short="Rooftop pool", kicker="A pool above the city",
@@ -142,28 +120,6 @@ PAGES["roof"] = S(
          ("Does it need a permit?", "Yes, and usually a more careful file than a pool in the ground, because of the structural study.")],
     gal=["pisina-prokat-taratsa-thalassa-sourouro", "ypsomeni-pisina-pagkos-maxilaria", "provoleis-led-nychta-pisina"],
     rel=["plunge", "permit", "spa", "slope"])
-
-PAGES["hotel"] = S(
-    slug="pool-for-hotels-and-rentals", short="Pools for rentals", kicker="For hotels, villas and holiday rentals",
-    title="Pool for a hotel, villa or holiday rental, built fast",
-    desc="Prefab pools for hotels, villas and holiday rentals: built off-season, safety rules, hard-wearing materials, easy upkeep. Ask for a survey of your property.",
-    h1="A pool for your rental: ready before the season starts",
-    lead="For a tourism business a pool is not a luxury: it is the photo that makes a guest book. And every week of delay is lost bookings. That is why build speed matters.",
-    ticks=["Built in winter, ready for Easter", "Materials that stand up to heavy use", "Equipment you control from your phone"],
-    hero="pisina-deck-xaplostres-kipos",
-    answer="Our pools at rental properties are usually built between autumn and spring. The walls arrive ready-made, so winter weather affects the schedule less than it would with a concrete pool.",
-    secs=[
-        ("What makes a pool “professional”", """<ul class="ticks"><li>Filter and pump sized for many bathers</li><li>Automatic pH and chlorine dosing for stable water</li><li>Lighting that makes the pool sell in evening photos</li><li>Non-slip steps and a shallow area for families</li></ul>
-<p>More about the {{k:automation|automation}} that saves you daily checks.</p>"""),
-        ("Rules and certification", """<p>Pools at tourist accommodation have extra obligations compared with private ones, depending on the type and size of the property: information signs, marked depths, hygiene rules. Your engineer will tell you what applies in your case. We design the pool so that it meets them.</p>"""),
-        ("One pool or several small ones?", """<p>Many villas prefer a small private pool per suite rather than one shared pool. With {{k:plunge|plunge pools}} this is possible in little space, and building repeats quickly when the walls are identical.</p>{{ph:mosaiko-kai-deck-to-vrady}}"""),
-        ("Upkeep during the season", """<p>The membrane needs no grout scrubbing and no painting. Daily water care and vacuuming the floor are enough. If it gets torn by accident, it is repaired locally with a patch of the same material, without emptying the pool.</p>"""),
-    ],
-    faq=[("Can you finish before May?", "If the paperwork is ready in time, usually yes. That is why it is best to start talking in the autumn."),
-         ("Does the membrane cope with many bathers?", "Haogenplast membrane with its protective coating resists abrasion and pool chemicals. With correct water chemistry it stays in good condition for many years."),
-         ("Do you also renovate an existing pool at a property?", "Yes, with a new membrane over the old concrete pool. See the renovation page.")],
-    gal=["pisina-deck-xaplostres-kipos", "galazio-nero-petrinos-toichos-limnos", "pisina-limnos-nychterini-fotografia"],
-    rel=["islands", "automation", "renovation", "kids"])
 
 PAGES["kids"] = S(
     slug="family-pool-shallow-area", short="Family pool", kicker="For families with young children",
@@ -229,45 +185,67 @@ PAGES["spa"] = S(
     gal=["spa-pisina-kalamoti-pergola-limnos", "pisina-limnos-nychterini-fotografia", "galazio-nero-petrinos-toichos-limnos"],
     rel=["plunge", "heatpump", "cover", "automation"])
 
-PAGES["renovation"] = S(
-    slug="old-pool-renovation", short="Pool renovation", kicker="Bringing an old pool back to life",
-    title="Renovating an old pool with a new PVC membrane",
-    desc="Renovation of a concrete pool or one with a worn membrane: a new Haogenplast membrane, usually without breaking tiles, with new steps and fittings. Ask for a visit.",
-    h1="Pool renovation: a new look without the jackhammer",
-    lead="Tiles coming loose, cracks in the render, water disappearing every day: an old pool does not necessarily need demolishing. A new PVC membrane lines the existing structure and makes it watertight again from scratch.",
-    ticks=["In most cases no need to break out the old tiles", "New watertightness over the whole surface", "A chance for new inlets, lights and colour"],
-    hero="membrani-gkri-meta-tin-kollisi",
-    answer="In a membrane renovation, the old concrete pool becomes a shell. We clean it, repair major irregularities, lay a protective geotextile and weld a PVC membrane on top to the exact shape of the pool.",
+PAGES["dims"] = S(
+    slug="small-pool-sizes", short="Small pool sizes", kicker="How small can it be",
+    title="Small pool sizes: 3×2, 4×2, 5×2.5 and 6×3 metres",
+    desc="What sizes a small prefab pool comes in, how much water each needs, what fits in a 30, 50 or 80 m² yard and which depth suits each use.",
+    h1="Small pool sizes: what fits in your yard",
+    lead="The most common question from people with a small yard is 'how small can it be?'. The answer depends on three things: what you want to do in the water, how much space must stay free around it and how deep you want it.",
+    ticks=["From about 3 × 2 m for a plunge pool", "A table of water volume for each size", "Always with a small-scale works approval"],
+    hero="mikri-pisina-aulis-thea-kolpos",
+    answer="A small prefab pool starts at about 3 × 2 metres for a plunge pool and goes up to 6 × 3 metres for family use. Beyond that it is a normal garden pool.",
     secs=[
-        ("Diagnosis first", """<p>At the visit we check the structural condition of the pool, whether there are big cracks or settlement, where it is losing water and what state the pipework is in. If the shell is sound, the membrane solves the leak. If it is not, we will tell you straight.</p>"""),
-        ("The renovation steps", """<ul class="ticks"><li>Draining and cleaning, removing loose tiles</li><li>Local repairs and smoothing out irregularities</li><li>New fittings: skimmer, inlets, lights where needed</li><li>Protective geotextile and welding of the membrane</li><li>Filling and restarting the equipment</li></ul>{{ph:membrani-gkri-meta-tin-kollisi}}"""),
-        ("And the equipment?", """<p>It is the best moment to swap an old, noisy pump for an {{k:pump|inverter pump}}, fit {{k:lighting|LED lights}} in place of old bulbs, or add {{k:automation|automatic dosing}}. All of it is done with the pool empty, before the membrane.</p>"""),
-        ("Pools with an old membrane", """<p>If your pool already has a membrane that is tired or faded, replacing it is even simpler: we remove the old one, check walls and floor, and fit a new one. We also work on pools we did not build.</p>"""),
+        ("Common sizes", """<table class="cmp"><tr><th>Size</th><th>Surface</th><th>Water at 1.20 m depth</th><th>For</th></tr>
+<tr><td>3 × 2 m</td><td>6 m²</td><td>about 7 m³</td><td>Plunge pool, cooling off, a bench</td></tr>
+<tr><td>4 × 2 m</td><td>8 m²</td><td>about 10 m³</td><td>Two adults, dips, relaxing</td></tr>
+<tr><td>5 × 2.5 m</td><td>12.5 m²</td><td>about 15 m³</td><td>A couple with a child, a few strokes</td></tr>
+<tr><td>6 × 3 m</td><td>18 m²</td><td>about 22 m³</td><td>A family, play, swimming on the spot</td></tr></table>
+<p>Volume is length × width × depth. Less water means faster heating, a smaller filter and fewer chemicals.</p>"""),
+        ("The space we leave around it", """<ul class="ticks"><li>A path of about 80 cm on the sides you walk along.</li><li>Room for two loungers or a seating area on the sunny side.</li><li>A small spot for the plant room, often a pit in a corner.</li><li>The distances from the plot boundaries your engineer sets.</li></ul><p>In a 30 m² yard a 4 × 2 m pool leaves room to live around it. 50 m² easily takes 5 × 2.5 m, and 80 m² a 6 × 3 m pool.</p>"""),
+        ("Depth for a small pool", """<p>In a small pool depth matters more than length. At about 1.20 m adults stand with the water at chest height and children play on the steps. For a {{k:plunge|plunge pool}} we go a little deeper, for {{k:kids|families with young children}} shallower, with a shallow zone. More in {{k:size|size and depth}}.</p>"""),
+        ("A shape that saves space", """<p>A long, narrow pool along the fence leaves more free garden than a square one in the middle. Steps across the full width double as a bench and save the space of a stainless ladder.</p>{{ph:skalopatia-oloklira-plati}}"""),
     ],
-    faq=[("How long does a renovation take?", "Usually a few working days on site, once the membrane is ready. We make the membrane to order after an exact measurement."),
-         ("Can it be done on a free-form pool?", "Yes, with careful measurement and more welding work on site."),
-         ("Does the depth change?", "No, the membrane follows the existing shape. Changing the depth is a different conversation, about local structural work.")],
-    gal=["membrani-gkri-meta-tin-kollisi", "proto-nero-membrani-bez", "membrani-mosaiko-gemisma"],
-    rel=["liner", "pump", "lighting", "warranty"])
+    faq=[("What is the smallest pool you build?", "About 3 × 2 m, as a plunge pool. Smaller than that it becomes a spa, see the spa and hydromassage page."),
+         ("Does a 3 × 2 pool need a permit?", "Yes. Even the smallest permanent pool needs a small-scale works approval from an engineer.")],
+    gal=["mikri-pisina-aulis-thea-kolpos", "skalopatia-oloklira-plati", "lefki-membrani-tirkouaz-ilios"],
+    rel=["mini", "plunge", "size", "permit"])
 
-PAGES["islands"] = S(
-    slug="prefab-pools-greek-islands", short="Pools on the islands", kicker="Cyclades, Dodecanese, Ionian, North Aegean",
-    title="Prefab pools on the Greek islands: how we run the project",
-    desc="Prefab pools on Greek islands: shipping materials by ferry, the crew on the island, tanker water, wind and salt. Projects on Limnos, Mykonos, Rhodes, Corfu.",
-    h1="A pool on the island: everything travels on one lorry",
-    lead="An island project has two challenges: transport, and the time a crew spends away from base. A prefab pool solves both, because all the materials are loaded together and the work on site is short.",
-    ticks=["One load with walls, membrane and equipment", "Well-organised work, few days on the island", "Materials that cope with salt and wind"],
-    hero="galazio-nero-petrinos-toichos-limnos",
-    answer="We have built pools on Limnos, Mykonos, Rhodes, Corfu, Salamina and elsewhere. Experience has taught us to organise the trip, local partners for the dig and the water for the first fill well in advance.",
+PAGES["cocktail"] = S(
+    slug="cocktail-pool", short="Cocktail pool", kicker="For chatting with your feet in the water",
+    title="Cocktail pool: a small pool for relaxing with friends",
+    desc="Prefab cocktail pool: a small, shallow pool with benches to sit on, heating and lights. For yards, terraces and roofs where company matters more than laps.",
+    h1="Cocktail pool: the small pool that is a lounge",
+    lead="A cocktail pool is not for laps. It is for sitting with friends, water at waist height, a drink on the edge and light from below. Small, shallow, with benches along most of the sides.",
+    ticks=["Benches to sit on in the water", "Little water, quick to heat", "Fits a yard, terrace or roof"],
+    hero="ypsomeni-pisina-pagkos-maxilaria",
+    answer="A cocktail pool is a small pool, usually up to 4 × 3 metres, about 1 metre deep, with wide benches in the water. It is designed for sitting and company, not swimming.",
     secs=[
-        ("Transport and organisation", """<p>The steel walls, buttresses, membrane and equipment fit on one lorry. No concrete is needed for the whole pool, only for the ring at the base, which a local contractor usually supplies. That keeps our own crew's days on the island to a minimum.</p>"""),
-        ("Water for the first fill", """<p>On many islands the mains cannot fill a pool. We arrange tankers with you from local suppliers, with water suitable for a pool. The volume is worked out in advance so that no extra or missing trips are needed.</p>"""),
-        ("Wind, sun and salt", """<p>The meltemi winds push leaves and dust into the pool, so skimmers go on the downwind side. Strong sun fades materials, so we prefer membranes with UV protection. The equipment goes in a covered spot, away from the salt spray.</p>{{ph:pisina-limnos-nychterini-fotografia}}"""),
-        ("Where we have worked", """<ul class="chips"><li>Limnos</li><li>Mykonos</li><li>Rhodes</li><li>Corfu</li><li>Salamina</li><li>Oropos</li><li>Trikala</li></ul>
-<p>See the photos in our {{k:projects|projects}}. For rental properties on the islands, see also {{k:hotel|pools for hotels}}.</p>"""),
+        ("Benches, not laps", """<p>The heart of a cocktail pool is its benches. A wide step on two or three sides, about 40–50 cm deep, seats four to six people. The membrane covers the benches too, with an anti-slip texture where you step.</p>{{ph:skalopatia-gonia-prin-membrani}}"""),
+        ("Warm water from April", """<p>With only a few cubic metres, a small {{k:heatpump|heat pump}} warms the water quickly. A cover keeps the heat overnight. Add massage jets to the benches and it comes close to a {{k:spa|spa}}.</p>"""),
+        ("Light and atmosphere", """<p>One or two {{k:lighting|LED or RGB}} lights are enough for a small pool. The edge becomes a side table, and with timber or stone around it the pool joins the garden seating.</p>"""),
+        ("Raised or in the ground", """<p>A cocktail pool can sit half above ground, with the wall at seat height. Digging is smaller and the edge becomes a bench from outside too. See the {{k:slope|pool on a sloping plot}} and the {{k:roof|rooftop pool}}.</p>"""),
     ],
-    faq=[("When should I start to swim this summer?", "In autumn or winter, so the paperwork can go through and the build does not clash with peak ferry season."),
-         ("Who looks after the pool when I am away?", "With automation and Wi-Fi you check the filter and chemistry remotely. It is still good to have someone local for the basics."),
-         ("Are there extra costs for the islands?", "Yes, the transport and the crew's accommodation. They are listed separately in the quote.")],
-    gal=["galazio-nero-petrinos-toichos-limnos", "spa-pisina-kalamoti-pergola-limnos", "pisina-prokat-taratsa-thalassa-sourouro"],
-    rel=["hotel", "automation", "liner", "process"])
+    faq=[("Can children use it?", "Yes, the shallow depth helps, but always supervised. For play and swimming, see the family pool with a shallow area."),
+         ("Does it need a filter like a normal pool?", "Yes. It has a filter, pump and disinfection, just smaller.")],
+    gal=["ypsomeni-pisina-pagkos-maxilaria", "ypsomeni-pisina-xylo-nychta", "provoleis-led-nychta-pisina"],
+    rel=["plunge", "spa", "dims", "roof"])
+
+PAGES["smallcare"] = S(
+    slug="small-pool-care", short="Small pool care", kicker="Little water, little work",
+    title="Small pool care: less water, faster changes",
+    desc="How to look after a small pool, plunge pool or spa: why water changes faster in a small volume, the right doses, filter, cover and a 15-minute routine.",
+    h1="Small pool care: a few minutes, the right doses",
+    lead="A small pool needs less work than a big one, but it reacts faster. A few cubic metres heat up, cloud and clear more quickly. The secret is small doses, often.",
+    ticks=["A routine of about 15 minutes a week", "Small doses, because the volume is small", "Automatic dosing when you are away"],
+    hero="lefki-membrani-tirkouaz-ilios",
+    answer="In a small pool chemicals act more strongly and a busy afternoon with friends changes the water noticeably. Test more often, dose less and keep the cover on when the pool is not in use.",
+    secs=[
+        ("Why it changes faster", """<p>In 10 cubic metres, two people wearing sunscreen and half an hour of July sun make a bigger difference than in 50. The same goes for warm water in a {{k:spa|spa}} or {{k:plunge|plunge pool}}: heat uses up chlorine faster.</p>"""),
+        ("The weekly routine", """<ol class="tl"><li>Test pH and chlorine twice a week in summer.</li><li>Empty the skimmer basket.</li><li>Brush the waterline.</li><li>Check the filter gauge.</li><li>Cover the pool when you leave.</li></ol><p>The chemistry is explained simply in {{k:chemistry|pH and chlorine}}.</p>"""),
+        ("The right doses", """<p>Labels usually give a dose per 10 or per 50 cubic metres. Work out your own volume from the {{k:dims|pool size}} and start with half a dose. It is easier to add than to dilute.</p>"""),
+        ("Automation for when you are away", """<p>A small pH and chlorine doser or a small salt cell keeps the water stable when the house is closed for days. See {{k:automation|pool automation}}.</p>"""),
+    ],
+    faq=[("Do I change the water more often in a small pool?", "Not all of it. You top up what evaporates and what leaves with filter backwashes. A full drain only if a technician suggests it."),
+         ("Is a robot cleaner worth it in a small pool?", "Yes, there are small robots for pools like these. In very small ones a brush and a hand vacuum are enough.")],
+    gal=["lefki-membrani-tirkouaz-ilios", "skimmer-se-chalyvdino-toichoma", "mple-membrani-skimmer-gemisma"],
+    rel=["chemistry", "automation", "dims", "mini"])

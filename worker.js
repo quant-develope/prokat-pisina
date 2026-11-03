@@ -8,6 +8,19 @@ const FROM = "form@spartakos-pisina.com";
 const TO = "pisina.gr@gmail.com";
 const MAX_FIELD = 2000;
 
+// Pages removed on 2026-11-03 when this site was narrowed to small pools (mini, plunge, cocktail, spa, rooftop).
+// Other Spartakos sites own infinity/villa/hotel pools, renovation and islands.
+const MOVED = {
+  "/pisina-infinity-yperxeilisis/": "/orthogonia-pisina-prokat/",
+  "/pisina-gia-xenodocheio-airbnb/": "/plunge-pool-pisina/",
+  "/anakainisi-palias-pisinas/": "/membrani-haogenplast-pisinas/",
+  "/pisines-prokat-sta-nisia/": "/",
+  "/en/infinity-overflow-pool/": "/en/rectangular-prefab-pool/",
+  "/en/pool-for-hotels-and-rentals/": "/en/plunge-pool/",
+  "/en/old-pool-renovation/": "/en/haogenplast-pool-membrane/",
+  "/en/prefab-pools-greek-islands/": "/en/",
+};
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -16,6 +29,8 @@ export default {
       // one address for Google: the old workers.dev address and www. are moved permanently to SITE_URL
       return Response.redirect(site.origin + url.pathname + url.search, 301);
     }
+    const moved = MOVED[url.pathname.endsWith("/") ? url.pathname : url.pathname + "/"];
+    if (moved) return Response.redirect(url.origin + moved, 301);
     if (url.pathname !== "/api/lead") return env.ASSETS.fetch(request);
     if (request.method !== "POST") return json({ success: false, message: "POST only" }, 405);
     const origin = request.headers.get("Origin");

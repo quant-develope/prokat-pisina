@@ -3,14 +3,15 @@ Same keys as pages_el*.py (the build stops if one language is missing a page).""
 
 AREA = "Attica, the islands and all of Greece"
 
-NAV = [("rect", "Pools"), ("liner", "Membrane"), ("process", "How it works"), ("projects", "Projects"),
+NAV = [("mini", "Small pool"), ("plunge", "Plunge pool"), ("dims", "Sizes"), ("liner", "Membrane"), ("projects", "Projects"),
        ("faq", "Questions"), ("contact", "Contact")]
 
 MENU = [
-    ("Pool types", [("rect", "Rectangular family pool"), ("infinity", "Infinity / overflow"), ("mini", "Small pool"),
-                    ("plunge", "Plunge pool"), ("slope", "Pool on a slope"), ("roof", "Rooftop pool"),
-                    ("hotel", "Hotels & holiday rentals"), ("kids", "Family pool with shallow area"), ("swim", "Counter-current swimming"),
-                    ("spa", "Spa & hydromassage"), ("renovation", "Old pool renovation"), ("islands", "Pools on the islands")]),
+    ("Small pools", [("mini", "Small pool"), ("plunge", "Plunge pool"), ("cocktail", "Cocktail pool"),
+                     ("spa", "Spa & hydromassage"), ("roof", "Rooftop pool"), ("dims", "Small pool sizes"),
+                     ("smallcare", "Small pool care")]),
+    ("Other pools", [("rect", "Rectangular family pool"), ("slope", "Pool on a slope"),
+                     ("kids", "Family pool with shallow area"), ("swim", "Counter-current swimming")]),
     ("Materials & equipment", [("steel", "Galvanised steel walls"), ("liner", "Haogenplast membrane"), ("filtration", "Filtration"),
                                ("pump", "Inverter pump"), ("heatpump", "Heat pump"), ("lighting", "RGB lighting"),
                                ("automation", "Automation & Wi-Fi"), ("cover", "Pool covers")]),
@@ -26,8 +27,8 @@ FORM = dict(eb="Free survey", h="Tell us where you want the pool. We will do the
             p="Leave your name and phone number. The same technician who will visit your site calls you back, not a call centre.",
             perks=["You message or call us", "We visit, measure and take photos", "You get a written costing, line by line"],
             name="Full name", phone="Mobile or landline", area="Area / island", type="Interested in",
-            opts=["New pool", "Infinity / overflow", "Small or plunge pool", "Spa with hydromassage", "Renovating an old pool", "I need advice first"],
-            msg="A few words about the space", ph="e.g. garden 10 × 6 m, gentle slope, access from the road",
+            opts=["Small pool", "Plunge or cocktail pool", "Spa with hydromassage", "Rooftop pool", "A larger pool", "I need advice first"],
+            msg="A few words about the space", ph="e.g. yard 6 × 5 m, access through a narrow passage",
             send="Send the request", alt="Or send the same message by",
             note="Only our technician sees your details.", privt="Personal data")
 
@@ -35,12 +36,12 @@ FORM = dict(eb="Free survey", h="Tell us where you want the pool. We will do the
 def _home(p, B):
     L = lambda k: B.path_of("en", k)  # noqa: E731
     pc = lambda n, s="(min-width: 1000px) 30vw, 100vw": B.pic(n, "en", s, zoom=False)  # noqa: E731
-    tiles = [("rect", "pisina-me-gkazon-kai-xylo", "Rectangular family pool", "The classic garden pool, with steps across its full width."),
-             ("infinity", "infinity-pisina-skouri-membrani", "Infinity / overflow", "Water level with the paving, for plots with a view."),
-             ("mini", "mikri-pisina-aulis-thea-kolpos", "Small pool", "For courtyards and back gardens of a few square metres."),
-             ("slope", "ypsomeni-pisina-pagkos-maxilaria", "On a sloping plot", "Half in the ground, half out, with a bench to sit on."),
+    tiles = [("mini", "mikri-pisina-aulis-thea-kolpos", "Small pool", "For courtyards and back gardens of a few square metres."),
+             ("plunge", "skouro-nero-pisinas-deck", "Plunge pool", "Small footprint, as deep as you need to cool off."),
+             ("cocktail", "ypsomeni-pisina-pagkos-maxilaria", "Cocktail pool", "Shallow, with benches: a lounge in the water."),
              ("spa", "spa-pisina-kalamoti-pergola-limnos", "Spa & hydromassage", "Warm water and massage jets, all year round."),
-             ("renovation", "membrani-gkri-meta-tin-kollisi", "Renovation", "An old concrete pool? We reline it with a new membrane.")]
+             ("roof", "pisina-prokat-taratsa-thalassa-sourouro", "Rooftop pool", "A small pool above the city, with a structural study."),
+             ("dims", "skalopatia-oloklira-plati", "Sizes", "From 3 × 2 to 6 × 3 m: what fits in your yard.")]
     cards = "".join('<a class="tile" href="%s">%s<span class="tile-t"><b>%s</b><small>%s</small><i>Read more →</i></span></a>' % (L(k), pc(n), t, s) for k, n, t, s in tiles)
     places = "".join("<span>%s</span>" % x for x in ["Limnos", "Mykonos", "Rhodes", "Corfu", "Salamina", "Oropos", "Trikala", "Kallithea", "Northern Athens"] * 2)
     sw = B.gallery(["haogenplast-white-deigma", "haogenplast-sand-deigma", "haogenplast-navy-blue-deigma", "haogenplast-black-deigma"], "en", "gal sw")
@@ -48,10 +49,10 @@ def _home(p, B):
  <div class="hero-bg">{hero}</div>
  <div class="w hero-in">
   <div>
-   <p class="kick">Pisina Prokat - Spartakos · {area}</p>
-   <h1>A permanent prefab pool, <em>filled with water in a few weeks</em></h1>
+   <p class="kick">Small prefab pools · {area}</p>
+   <h1>A small pool for your yard or garden, <em>permanent, with water in a few weeks</em></h1>
    <p class="lead">Factory-made galvanised steel walls, a Haogenplast membrane with a ten-year warranty and one crew that does the whole job, from the first measurement to the first swim.</p>
-   <ul class="ticks"><li>Site visit and written costing at no charge</li><li>Pools up to 50 m² under the small-scale works permit</li><li>Projects in Attica, the Cyclades, Dodecanese, Ionian and North Aegean</li></ul>
+   <ul class="ticks"><li>Small, plunge and cocktail pools from about 3 × 2 m</li><li>Wall panels that pass through a narrow entrance, no big machines</li><li>Site visit and written costing at no charge</li></ul>
    <p class="hero-note">Prefer to talk? <a href="tel:+302121048320">+30 212 104 8320</a> or WhatsApp <a href="https://wa.me/{wa}">+30 693 650 5824</a></p>
   </div>
   {card}
@@ -60,7 +61,7 @@ def _home(p, B):
 </section>
 {trust}
 <div class="places" aria-label="Places where we have built pools"><div class="places-t">{places}</div></div>
-<section class="band"><div class="w"><div class="bh"><div><p class="kick">What we build</p><h2>One construction method, many pool shapes</h2></div><a class="more" href="{hotel}">Pools for hotels →</a></div>
+<section class="band"><div class="w"><div class="bh"><div><p class="kick">What we build</p><h2>Small pools for yards, gardens and roof terraces</h2></div><a class="more" href="{rect}">A larger garden pool →</a></div>
 <div class="tiles">{cards}</div></div></section>
 <section class="band band-mint"><div class="w two">
  <div><p class="kick">Why prefab</p><h2>A pool assembled like precision engineering, not poured like a building</h2>
@@ -95,13 +96,13 @@ def _home(p, B):
            m3=B.fig("lefki-membrani-tirkouaz-ilios", "en", "(min-width: 1000px) 15vw, 50vw", "gfig"),
            liner_fig=B.fig("membrani-mosaiko-gemisma", "en"),
            gal=B.gallery(["pisina-prokat-taratsa-thalassa-sourouro", "skouro-nero-pisinas-deck"], "en", "gal gal-2"),
-           hotel=L("hotel"), compare=L("compare"), process=L("process"), liner=L("liner"), erga=L("projects"),
+           rect=L("rect"), compare=L("compare"), process=L("process"), liner=L("liner"), erga=L("projects"),
            permit=L("permit"), budget=L("budget"), location=L("location"), size=L("size"), heatpump=L("heatpump"), chemistry=L("chemistry"))
 
 
-HOME = dict(path="/en/", title="Prefab swimming pools in Greece | Pisina Prokat - Spartakos",
-            desc="Permanent prefab pools in galvanised steel with a Haogenplast membrane. Infinity, small pools, spa, renovation. Free site visit and a written quote.",
-            h1="Prefab swimming pools", short="Home", hero="infinity-pisina-thea-chorio", body=_home, cls="home", form_id="prosfora-2",
+HOME = dict(path="/en/", title="Small pools & plunge pools in Greece | Pisina Prokat - Spartakos",
+            desc="Small prefab pools for yards, gardens and roofs in Greece: mini pools, plunge pools, cocktail pools and spas from about 3 × 2 m. Free site visit and written quote.",
+            h1="Small prefab pools", short="Home", hero="infinity-pisina-thea-chorio", body=_home, cls="home", form_id="prosfora-2",
             form_title="Let's look at your space together",
             faq=[("How soon will I have a pool?", "Work on site takes a few weeks, because the walls arrive ready-made and we do not wait for a whole concrete shell to cure. Before that comes the time for the paperwork. We put the schedule in the quote."),
                  ("Why are there no prices?", "Because two pools of the same size can cost very different amounts depending on the ground, access and equipment. We would rather give you a figure that holds, in writing, after the visit."),
@@ -138,7 +139,7 @@ PAGES["projects"] = dict(
     slug="project-photos", short="Projects", title="Project photos: prefab pools | Pisina Prokat - Spartakos",
     desc="Photos of prefab pools we have built: Limnos, infinity pools, spa, above-ground pools, night lighting and the stages of construction.",
     h1="Projects", hero="mosaiko-kai-deck-to-vrady", body=_projects,
-    rel=["infinity", "spa", "slope", "islands"])
+    rel=["rect", "spa", "slope", "location"])
 
 
 def _faq(p, B):
@@ -159,9 +160,9 @@ PAGES["faq"] = dict(
          ("Will my electricity bill go up a lot?", 'The main consumer is the pump. With an inverter pump running at low speed most of the time, consumption drops a lot. See <a href="/en/inverter-pool-pump/">inverter pump</a>.'),
          ("Where does the water for the first fill come from?", "From the mains, a borehole or a water tanker. Volume is length × width × average depth: a 7 × 3.5 m pool with an average depth of 1.35 m needs about 33 cubic metres."),
          ("Is it emptied in winter?", 'No. It stays full, with the level lowered, pipes protected and a cover on. In spring comes the <a href="/en/opening-the-pool-in-spring/">opening</a>.'),
-         ("Do you build pools on the islands?", 'Yes, often. See <a href="/en/prefab-pools-greek-islands/">pools on the islands</a>.'),
+         ("What is the smallest pool you build?", 'About 3 × 2 m, as a plunge pool. See <a href="/en/small-pool-sizes/">small pool sizes</a>.'),
          ("How do I find out the cost?", 'With a written quote after the visit. We do not give “from” prices. See <a href="/en/prefab-pool-cost/">what drives the cost</a>.'),
-         ("Do you take on a pool someone else built?", 'Yes, for renovation with a new membrane, once we have seen the condition of the shell. See <a href="/en/old-pool-renovation/">renovation</a>.')],
+         ("Will a pool fit in a yard with a narrow entrance?", 'Usually yes. The wall panels go through piece by piece along a passage of about one metre. See the <a href="/en/small-courtyard-pool/">small pool</a>.')],
     rel=["budget", "permit", "process", "warranty"])
 
 
