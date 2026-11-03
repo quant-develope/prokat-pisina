@@ -36,7 +36,7 @@ def _home(p, B):
     L = lambda k: B.path_of("el", k)  # noqa: E731
     pc = lambda n, s="(min-width: 1000px) 30vw, 100vw": B.pic(n, "el", s, zoom=False)  # noqa: E731
     tiles = [("rect", "pisina-me-gkazon-kai-xylo", "Ορθογώνια οικογενειακή", "Η κλασική πισίνα κήπου, με σκαλοπάτια σε όλο το πλάτος."),
-             ("infinity", "infinity-pisina-thea-chorio", "Infinity / υπερχείλιση", "Το νερό στο ύψος του δαπέδου, για οικόπεδα με θέα."),
+             ("infinity", "infinity-pisina-skouri-membrani", "Infinity / υπερχείλιση", "Το νερό στο ύψος του δαπέδου, για οικόπεδα με θέα."),
              ("mini", "mikri-pisina-aulis-thea-kolpos", "Μίνι πισίνα", "Για αυλές και πίσω κήπους από λίγα τετραγωνικά."),
              ("slope", "ypsomeni-pisina-pagkos-maxilaria", "Σε επικλινές οικόπεδο", "Μισή μέσα στο έδαφος, μισή έξω, με πάγκο για κάθισμα."),
              ("spa", "spa-pisina-kalamoti-pergola-limnos", "Spa & υδρομασάζ", "Ζεστό νερό και στόμια μασάζ, όλο τον χρόνο."),
@@ -88,20 +88,20 @@ def _home(p, B):
 </div></section>
 """.format(area="Αττική & νησιά", wa=B.WA, card=B.form_card("el", "Δωρεάν επίσκεψη & προσφορά"),
            trust=B.trust("el"), reviews=B.reviews("el"), places=places, cards=cards, sw=sw,
-           hero=B.pic("pisina-prokat-taratsa-thalassa-sourouro", "el", "100vw", eager=True, zoom=False),
-           hero_cap=B.PHOTOS["pisina-prokat-taratsa-thalassa-sourouro"][0],
+           hero=B.pic("infinity-pisina-thea-chorio", "el", "100vw", eager=True, zoom=False),
+           hero_cap=B.PHOTOS["infinity-pisina-thea-chorio"][0],
            m1=B.fig("chalyvdina-panels-sti-seira", "el", "(min-width: 1000px) 30vw, 100vw", "gfig"),
            m2=B.fig("lefki-membrani-prin-to-nero", "el", "(min-width: 1000px) 15vw, 50vw", "gfig"),
            m3=B.fig("lefki-membrani-tirkouaz-ilios", "el", "(min-width: 1000px) 15vw, 50vw", "gfig"),
            liner_fig=B.fig("membrani-mosaiko-gemisma", "el"),
-           gal=B.gallery(["galazio-nero-petrinos-toichos-limnos", "infinity-pisina-skouri-membrani"], "el", "gal gal-2"),
+           gal=B.gallery(["pisina-prokat-taratsa-thalassa-sourouro", "skouro-nero-pisinas-deck"], "el", "gal gal-2"),
            hotel=L("hotel"), compare=L("compare"), process=L("process"), liner=L("liner"), erga=L("projects"),
            permit=L("permit"), budget=L("budget"), location=L("location"), size=L("size"), heatpump=L("heatpump"), chemistry=L("chemistry"))
 
 
 HOME = dict(path="/", title="Πισίνες προκάτ με γραπτή προσφορά | Pisina Prokat - Spartakos",
             desc="Μόνιμες πισίνες προκάτ από γαλβανισμένο χάλυβα με μεμβράνη Haogenplast. Infinity, μίνι, spa, ανακαίνιση. Δωρεάν επίσκεψη και γραπτή προσφορά.",
-            h1="Πισίνες προκάτ", short="Αρχική", hero="pisina-prokat-taratsa-thalassa-sourouro", body=_home, cls="home", form_id="prosfora-2",
+            h1="Πισίνες προκάτ", short="Αρχική", hero="infinity-pisina-thea-chorio", body=_home, cls="home", form_id="prosfora-2",
             form_title="Ας δούμε μαζί τον χώρο σας",
             faq=[("Σε πόσο καιρό θα έχω πισίνα;", "Η δουλειά στο οικόπεδο κρατάει λίγες εβδομάδες, επειδή τα τοιχώματα έρχονται έτοιμα και δεν περιμένουμε να ωριμάσει σκυρόδεμα σε όλη την πισίνα. Πριν από αυτό μετράει ο χρόνος για τα χαρτιά. Το πρόγραμμα το γράφουμε στην προσφορά."),
                  ("Γιατί δεν βλέπω τιμές;", "Γιατί δύο πισίνες ίδιων διαστάσεων μπορεί να έχουν εντελώς άλλο κόστος, ανάλογα με το έδαφος, την πρόσβαση και τον εξοπλισμό. Προτιμάμε να σας δώσουμε έναν αριθμό που ισχύει, γραπτά, μετά την επίσκεψη."),

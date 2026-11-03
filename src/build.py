@@ -302,7 +302,7 @@ def business_ld(lang):
         "@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "@id": DOMAIN + "/#business",
         "name": NAME[lang], "alternateName": ["Pisina Prokat Spartakos", "Πισίνες Προκάτ Σπάρτακος", "Πισίνες Σπάρτακος", "Spartakos Pools"],
         "url": DOMAIN + path_of(lang, "home"), "logo": DOMAIN + "/icon-512.png",
-        "image": DOMAIN + "/img/pisina-prokat-taratsa-thalassa-sourouro.jpg", "telephone": PHONE_TEL, "email": EMAIL,
+        "image": DOMAIN + "/img/infinity-pisina-thea-chorio.jpg", "telephone": PHONE_TEL, "email": EMAIL,
         "address": {"@type": "PostalAddress", "streetAddress": "Ξενοφώντος 112" if lang == "el" else "Xenofontos 112",
                     "addressLocality": "Καλλιθέα" if lang == "el" else "Kallithea", "postalCode": "176 74",
                     "addressRegion": "Αττική" if lang == "el" else "Attica", "addressCountry": "GR"},

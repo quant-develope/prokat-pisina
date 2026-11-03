@@ -36,7 +36,7 @@ def _home(p, B):
     L = lambda k: B.path_of("en", k)  # noqa: E731
     pc = lambda n, s="(min-width: 1000px) 30vw, 100vw": B.pic(n, "en", s, zoom=False)  # noqa: E731
     tiles = [("rect", "pisina-me-gkazon-kai-xylo", "Rectangular family pool", "The classic garden pool, with steps across its full width."),
-             ("infinity", "infinity-pisina-thea-chorio", "Infinity / overflow", "Water level with the paving, for plots with a view."),
+             ("infinity", "infinity-pisina-skouri-membrani", "Infinity / overflow", "Water level with the paving, for plots with a view."),
              ("mini", "mikri-pisina-aulis-thea-kolpos", "Small pool", "For courtyards and back gardens of a few square metres."),
              ("slope", "ypsomeni-pisina-pagkos-maxilaria", "On a sloping plot", "Half in the ground, half out, with a bench to sit on."),
              ("spa", "spa-pisina-kalamoti-pergola-limnos", "Spa & hydromassage", "Warm water and massage jets, all year round."),
@@ -88,20 +88,20 @@ def _home(p, B):
 </div></section>
 """.format(area="Attica & islands", wa=B.WA, card=B.form_card("en", "Free site visit & quote"),
            trust=B.trust("en"), reviews=B.reviews("en"), places=places, cards=cards, sw=sw,
-           hero=B.pic("pisina-prokat-taratsa-thalassa-sourouro", "en", "100vw", eager=True, zoom=False),
-           hero_cap=B.PHOTOS["pisina-prokat-taratsa-thalassa-sourouro"][1],
+           hero=B.pic("infinity-pisina-thea-chorio", "en", "100vw", eager=True, zoom=False),
+           hero_cap=B.PHOTOS["infinity-pisina-thea-chorio"][1],
            m1=B.fig("chalyvdina-panels-sti-seira", "en", "(min-width: 1000px) 30vw, 100vw", "gfig"),
            m2=B.fig("lefki-membrani-prin-to-nero", "en", "(min-width: 1000px) 15vw, 50vw", "gfig"),
            m3=B.fig("lefki-membrani-tirkouaz-ilios", "en", "(min-width: 1000px) 15vw, 50vw", "gfig"),
            liner_fig=B.fig("membrani-mosaiko-gemisma", "en"),
-           gal=B.gallery(["galazio-nero-petrinos-toichos-limnos", "infinity-pisina-skouri-membrani"], "en", "gal gal-2"),
+           gal=B.gallery(["pisina-prokat-taratsa-thalassa-sourouro", "skouro-nero-pisinas-deck"], "en", "gal gal-2"),
            hotel=L("hotel"), compare=L("compare"), process=L("process"), liner=L("liner"), erga=L("projects"),
            permit=L("permit"), budget=L("budget"), location=L("location"), size=L("size"), heatpump=L("heatpump"), chemistry=L("chemistry"))
 
 
 HOME = dict(path="/en/", title="Prefab swimming pools in Greece | Pisina Prokat - Spartakos",
             desc="Permanent prefab pools in galvanised steel with a Haogenplast membrane. Infinity, small pools, spa, renovation. Free site visit and a written quote.",
-            h1="Prefab swimming pools", short="Home", hero="pisina-prokat-taratsa-thalassa-sourouro", body=_home, cls="home", form_id="prosfora-2",
+            h1="Prefab swimming pools", short="Home", hero="infinity-pisina-thea-chorio", body=_home, cls="home", form_id="prosfora-2",
             form_title="Let's look at your space together",
             faq=[("How soon will I have a pool?", "Work on site takes a few weeks, because the walls arrive ready-made and we do not wait for a whole concrete shell to cure. Before that comes the time for the paperwork. We put the schedule in the quote."),
                  ("Why are there no prices?", "Because two pools of the same size can cost very different amounts depending on the ground, access and equipment. We would rather give you a figure that holds, in writing, after the visit."),
