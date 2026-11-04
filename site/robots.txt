@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://prokat-pisina.unknwn-creation.workers.dev/sitemap.xml
+Sitemap: https://kataskevi-pisina.com/sitemap.xml
