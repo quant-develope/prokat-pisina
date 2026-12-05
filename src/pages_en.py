@@ -192,10 +192,10 @@ PAGES["privacy"] = dict(
     h1="Personal data", hero="skeletos-ypsomenis-pisinas-solines", no_form=True,
     body="""<section class="phero phero-plain"><div class="w phero-in"><h1>Personal data and photos</h1></div></section>
 <section class="band"><div class="w prose">
-<h2>Who is responsible</h2><p>The website “Pisina Prokat - Spartakos” belongs to the business Spartakos Pools (Πισίνες Σπάρτακος), Xenofontos 112, 176 74 Kallithea, Greece, email pisina.gr@gmail.com.</p>
+<h2>Who is responsible</h2><p>The website “Pisina Prokat - Spartakos” belongs to the business Spartakos Pools (Πισίνες Σπάρτακος), Xenofontos 112, 176 74 Kallithea, Greece, email pisinagr@gmail.com.</p>
 <h2>What we keep</h2><p>Only what you type into the form: name, phone, area, the type of pool and your message. It reaches our technician by email so they can reply to you. We do not sell it and we do not pass it to anyone else.</p>
 <p>We do not use tracking cookies or advertising tools. Fonts are loaded from Google Fonts and the map from Google Maps, under their own terms.</p>
-<p>To have your details deleted, just send an email to pisina.gr@gmail.com.</p>
+<p>To have your details deleted, just send an email to pisinagr@gmail.com.</p>
 <h2 id="photos">Photos</h2><p>Project photos belong to Spartakos Pools. You may share them with a link to this page. For any other use, ask for permission through the <a href="/en/contact/">contact page</a>. Photos marked “manufacturer photo” belong to Haogenplast and show its membrane ranges.</p>
 </div></section>""")
 
