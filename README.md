@@ -20,3 +20,5 @@ Sales site for permanent prefab pools, Greek + English (35 + 35 pages), served b
 
 This site owns **small pools**: mini pools for yards, plunge pools, cocktail pools, spas and rooftop pools, small pool sizes and care.
 Do not add infinity/villa/hotel, renovation, island or area pages: other Spartakos sites own those. Removed pages 301 in `worker.js` (MOVED).
+
+Builds: push to `main` starts Cloudflare Workers Builds through the Cloudflare GitHub app. If a push gets no "Workers Builds" check on GitHub, the app link is broken (happened 2026-12-04, reconnected 2026-12-06): GitHub → Settings → Applications → Cloudflare Workers and Pages.
